@@ -1,0 +1,77 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+
+# Runtime files
+*.pid
+*.seed
+*.lock
+
+# Directory for instrumented libs/etc
+lib-cov
+
+# Coverage directory used by tools like istanbul
+coverage
+
+# nyc instrumented files
+.nyc_output
+
+# Grunt intermediate storage (gruntjs.com)
+.grunt
+
+# Bower dependency directory (bower.io)
+bower_components
+
+# node-gyp files
+.lock-wscript
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Caches
+.cache
+.persistentcache
+
+# Compiled JavaScript files
+/dist
+/build
+*.js.map
+*.mjs.map
+*.cjs.map
+
+# TypeScript files
+*.ts.map
+*.tsx.map
+
+# Optional bundles folder
+/bundles
+
+# Dependencies
+/node_modules
+/jspm_packages
+
+# TypeScript v1.8+
+/*.js
+!*.d.ts
+
+# Optional npmrc file
+.npmrc
+
+# Environment variables
+.env
+.env.test
+
+# IDE and OS files
+.DS_Store # macOS
+Thumbs.db # Windows
+.idea/ # IntelliJ
+.vscode/ # VS Code (optional, as some settings can be shared)
